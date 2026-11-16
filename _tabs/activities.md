@@ -24,7 +24,7 @@ Together with [Simon Guilloud](https://simonguilloud.ch/), we organize the [Proo
 
 
 ## Conferences & Workshops Organization
-* GT LVP Days ([2025](https://groupes.renater.fr/wiki/lvp/journee_lvp_novembre2025), 2026) --- PC Chair
+* GT LVP Days ([2025](https://gdr-scilog.cnrs.fr/group/lvp/journee-lvp-2025/), [2026](https://gdr-scilog.cnrs.fr/group/lvp/journee-lvp-2026/)) --- PC Chair
 * [GT SCALP Days 2026](https://www.irif.fr/gt-scalp/journees-2026) --- Local organizer
 * [31st International Symposium on Model Checking Software](https://spin-web.github.io/SPIN2025/) --- **SPIN 2025** --- AE Chair
 * [24th Conference in Formal Methods in Computer-Aided Design](https://fmcad.forsyte.at/FMCAD24/) --- **FMCAD 2024** --- Web Chair

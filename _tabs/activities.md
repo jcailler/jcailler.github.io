@@ -9,7 +9,7 @@ I am the editor of the [AAR newsletter](https://aarinc.org//newletters). Please 
 
 > 
 Next Release:\\
-September 2026
+December 2026
 {: .prompt-tip }
 
 *Please note that this date is more of what you would call a guideline than an actual deadline.*  
@@ -24,7 +24,7 @@ Together with [Simon Guilloud](https://simonguilloud.ch/), we organize the [Proo
 
 
 ## Conferences & Workshops Organization
-* GT LVP Days ([2025](https://groupes.renater.fr/wiki/lvp/journee_lvp_novembre2025), 2026) --- PC Chair
+* GT LVP Days ([2025](https://gdr-scilog.cnrs.fr/group/lvp/journee-lvp-2025/), [2026](https://gdr-scilog.cnrs.fr/group/lvp/journee-lvp-2026/)) --- PC Chair
 * [GT SCALP Days 2026](https://www.irif.fr/gt-scalp/journees-2026) --- Local organizer
 * [31st International Symposium on Model Checking Software](https://spin-web.github.io/SPIN2025/) --- **SPIN 2025** --- AE Chair
 * [24th Conference in Formal Methods in Computer-Aided Design](https://fmcad.forsyte.at/FMCAD24/) --- **FMCAD 2024** --- Web Chair
@@ -46,11 +46,13 @@ Together with [Simon Guilloud](https://simonguilloud.ch/), we organize the [Proo
 
 ## Journal Reviewer
 * [Science of Computer Programming](https://www.sciencedirect.com/journal/science-of-computer-programming) (2025, 2026)
-* [Journal of Logical and Algebraic Methods in Programming](https://www.sciencedirect.com/journal/journal-of-logical-and-algebraic-methods-in-programming) (2025)
+* [Journal of Logical and Algebraic Methods in Programming](https://www.sciencedirect.com/journal/journal-of-logical-and-algebraic-methods-in-programming) (2025, 2026)
 * [Journal of Applied Logic](https://www.collegepublications.co.uk/ifcolog/) (2025)
 
 
 ## Subreviewer
+* [International Conference on Foundations and Formal Methods for Software and Systems](https://etaps.org/about/ifs/) --- **IFS** ([2027](https://etaps.org/2027/conferences/ifs/))
+* [The Symposium On Applied Computing](https://www.sigapp.org/sac/) --- **SAC** ([2027](https://www.sigapp.org/sac/sac2027/))
 * [International Joint Conference on Automated Reasoning](https://ijcar.org/) --- **IJCAR** ([2022](https://www.floc2022.org/), [2024](https://merz.gitlabpages.inria.fr/2024-ijcar/), [2026](https://www.floc26.org/ijcar))
 * [International Conference on Interactive Theorem Proving](https://itp-conference.github.io/) --- **ITP** ([2025](https://icetcs.github.io/frocos-itp-tableaux25/))
 * [International Conference on Automated Deduction](https://cadeinc.org/) --- **CADE** ([2025](https://www.dhbw-stuttgart.de/cade-30/))

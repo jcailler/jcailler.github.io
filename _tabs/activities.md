@@ -32,6 +32,7 @@ Together with [Simon Guilloud](https://simonguilloud.ch/), we organize the [Proo
 
 
 ## PC Member
+* [International Conference on Interactive Theorem Proving](https://itp-conference.github.io/) --- **ITP** ([2027](https://itp-conference-2027.github.io/))
 * [EACSL Annual Conference on Computer Science Logic](https://www.eacsl.org/csl-conferences/) --- **CSL** ([2027](https://csl2027.github.io/index.html))
 * [Certified Programs and Proofs](https://sigplan.org/Conferences/CPP/) --- **CPP** ([2027](https://popl27.sigplan.org/home/CPP-2027))
 * [International Conference on Logic for Programming, Artificial Intelligence and Reasoning](https://en.wikipedia.org/wiki/Logic_for_Programming,_Artificial_Intelligence_and_Reasoning) --- **LPAR** ([2026](https://easychair.org/smart-program/LPAR-26/))
